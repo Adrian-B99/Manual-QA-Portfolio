@@ -1,10 +1,10 @@
-# Junior Manual QA Portfolio
+# Manual QA Portfolio
 
 A portfolio of practical manual testing projects demonstrating my skills in test case design, test execution, bug reporting, SQL data validation, and REST API testing.
 
 ## About Me
 
-My name is Adrian I am an aspiring **Junior QA Tester** developing my skills in manual software testing and quality assurance through independent testing projects and continuous learning.
+My name is Adrian I am an aspiring **QA Tester** developing my skills in manual software testing and quality assurance through independent testing projects and continuous learning.
 
 I am building my QA knowledge through the **Tester Oprogramowania od Podstaw: Praktyczny Bootcamp QA course by Rafał Podraza**, along with supplementary learning materials and YouTube tutorials.
 
